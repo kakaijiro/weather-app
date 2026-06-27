@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* WeatherApp カラートークン (dark-only テーマ) */
+    --background:        243 96%  9%;   /* Neutral 900 */
+    --foreground:          0  0% 100%;  /* Neutral 0 */
+
+    --card:              243 23% 24%;   /* Neutral 700 */
+    --card-foreground:     0  0% 100%;
+    --card-alt:          243 27% 20%;   /* Neutral 800 */
+    --card-hover:        243 23% 30%;   /* Neutral 600 */
+
+    --popover:           243 23% 24%;
+    --popover-foreground:  0  0% 100%;
+
+    --primary:            28 100% 52%;  /* Orange 500 */
+    --primary-foreground:  0   0% 100%;
+
+    --secondary:         243 27% 20%;
+    --secondary-foreground: 0  0% 100%;
+
+    --muted:             243 27% 20%;
+    --muted-foreground:  240  6% 70%;   /* Neutral 300 */
+
+    --accent:            233 67% 56%;   /* Blue 500 */
+    --accent-dark:       248 70% 36%;   /* Blue 700 */
+    --accent-foreground:   0  0% 100%;
+
+    --destructive:         0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border:            250  6% 84%;   /* Neutral 200 */
+    --input:             243 23% 30%;
+    --ring:               28 100% 52%;
+
+    --radius:            0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border box-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    -webkit-font-smoothing: antialiased;
+  }
+}
